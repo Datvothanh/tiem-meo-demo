@@ -1,0 +1,266 @@
+{
+ "bg": {
+  "p1-street": {
+   "file": "assets/real/bg/p1-street.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "p2-counter": {
+   "file": "assets/real/bg/p2-counter.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "p3-bath": {
+   "file": "assets/real/bg/p3-bath.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "p4-groom": {
+   "file": "assets/real/bg/p4-groom.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "p5-corner": {
+   "file": "assets/real/bg/p5-corner.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ },
+ "still": {
+  "s1-box": {
+   "file": "assets/real/still/s1-box.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s2-carrier": {
+   "file": "assets/real/still/s2-carrier.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s3-tub-dry": {
+   "file": "assets/real/still/s3-tub-dry.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s4-tub-wet": {
+   "file": "assets/real/still/s4-tub-wet.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s6-tub-fluffy": {
+   "file": "assets/real/still/s6-tub-fluffy.jpg",
+   "size": [
+    1600,
+    901
+   ]
+  },
+  "s7-groom": {
+   "file": "assets/real/still/s7-groom.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s8-eat": {
+   "file": "assets/real/still/s8-eat.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "s9-sleep": {
+   "file": "assets/real/still/s9-sleep.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "h1-handover": {
+   "file": "assets/real/still/h1-handover.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  "k3-paw": {
+   "file": "assets/real/still/k3-paw.jpg",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ },
+ "props": {
+  "shower": {
+   "file": "assets/real/props/shower.webp",
+   "size": [
+    153,
+    400
+   ]
+  },
+  "shampoo": {
+   "file": "assets/real/props/shampoo.webp",
+   "size": [
+    174,
+    400
+   ]
+  },
+  "duck": {
+   "file": "assets/real/props/duck.webp",
+   "size": [
+    335,
+    362
+   ]
+  },
+  "towels": {
+   "file": "assets/real/props/towels.webp",
+   "size": [
+    400,
+    295
+   ]
+  },
+  "dryer": {
+   "file": "assets/real/props/dryer.webp",
+   "size": [
+    324,
+    400
+   ]
+  },
+  "foam": {
+   "file": "assets/real/props/foam.webp",
+   "size": [
+    400,
+    299
+   ]
+  },
+  "brush": {
+   "file": "assets/real/props/brush.webp",
+   "size": [
+    220,
+    400
+   ]
+  },
+  "clipper": {
+   "file": "assets/real/props/clipper.webp",
+   "size": [
+    229,
+    400
+   ]
+  },
+  "fur": {
+   "file": "assets/real/props/fur.webp",
+   "size": [
+    348,
+    400
+   ]
+  },
+  "comb": {
+   "file": "assets/real/props/comb.webp",
+   "size": [
+    125,
+    400
+   ]
+  }
+ },
+ "clips": {
+  "c1-box": {
+   "file": "assets/real/clips/c1-box.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c2-carrier": {
+   "file": "assets/real/clips/c2-carrier.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c3-tub-dry": {
+   "file": "assets/real/clips/c3-tub-dry.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c4-tub-wet": {
+   "file": "assets/real/clips/c4-tub-wet.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c5-tub-shake": {
+   "file": "assets/real/clips/c5-tub-shake.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": false
+  },
+  "c6-tub-fluffy": {
+   "file": "assets/real/clips/c6-tub-fluffy.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c7-groom": {
+   "file": "assets/real/clips/c7-groom.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c8-eat": {
+   "file": "assets/real/clips/c8-eat.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  },
+  "c9-sleep": {
+   "file": "assets/real/clips/c9-sleep.mp4",
+   "size": [
+    1280,
+    720
+   ],
+   "fps": 24,
+   "loop": true
+  }
+ }
+}
